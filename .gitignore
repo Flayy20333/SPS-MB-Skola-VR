@@ -1,0 +1,16 @@
+/*
+!/.gitignore
+!/AGENTS.md
+!/README.md
+!/Model/
+!/SPS_MB_Skola_VR/
+/SPS_MB_Skola_VR/Binaries/
+/SPS_MB_Skola_VR/DerivedDataCache/
+/SPS_MB_Skola_VR/Intermediate/
+/SPS_MB_Skola_VR/Saved/
+/SPS_MB_Skola_VR/Content/Python/init_unreal.py
+.DS_Store
+__pycache__/
+*.blend1
+/Model/Unreal/*.zip
+/Model/Unreal/Textury/*.zip
